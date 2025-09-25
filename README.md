@@ -34,8 +34,10 @@ torch, numpy, pandas, matplotlib, seaborn, shap, scipy
  ## Citation
  If you use this code, please cite:
 
-Petalcorin M.I.R (2025) Reconstructing the Mitochondrial Proton Motive Force Using Physics-Informed Neural Networks and Surrogate Bioenergetic Signals (bioRxiv) (in preparation).
-DATASHEET.md
+Petalcorin M.I.R (2025) Reconstructing the Mitochondrial Proton Motive Force Using Physics-Informed Neural Networks and Surrogate Bioenergetic Signals bioRxiv.101101 (2025.09.19), 677356v1 
+https://www.biorxiv.org/cgi/content/short/2025.09.19.677356v1
+<img width="628" height="470" alt="Screenshot 2025-09-25 at 11 00 50" src="https://github.com/user-attachments/assets/a35d6536-4e3e-41f0-bfb4-7f05da164647" />
+
 
  # Datasheet for Synthetic Dataset: 
  pmf_synthetic_curriculum.csv
